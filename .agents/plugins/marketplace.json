@@ -1,0 +1,20 @@
+{
+  "name": "search-pr-runner-marketplace",
+  "interface": {
+    "displayName": "Search GitHub PRs Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "search-github-prs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/search-github-prs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
