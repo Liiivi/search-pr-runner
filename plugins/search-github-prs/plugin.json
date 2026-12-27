@@ -1,0 +1,12 @@
+{
+  "name": "search-github-prs",
+  "version": "0.1.0",
+  "description": "Search GitHub pull requests by repository and exact title.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Search GitHub PRs",
+    "shortDescription": "Search GitHub pull requests by title.",
+    "developerName": "Liiivi",
+    "category": "Developer Tools"
+  }
+}
